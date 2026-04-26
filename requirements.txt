@@ -1,0 +1,81 @@
+# =========================================================
+# AI Engine - Python Dependencies
+# =========================================================
+# Compatible with Python 3.10+ (recommended: 3.11; Windows development should use Python 3.11)
+# Python 3.14 may require a Rust/MSVC toolchain for some wheel builds and is not recommended locally.
+# =========================================================
+
+
+# =========================================================
+# CORE FRAMEWORK
+# =========================================================
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+
+
+# =========================================================
+# CONFIG / ENV
+# =========================================================
+# Pydantic pinned to a Python 3.14-compatible pair with prebuilt wheels
+pydantic==2.13.0
+pydantic-core==2.46.0
+pydantic-settings==2.3.4
+python-dotenv==1.0.1
+
+
+# =========================================================
+# HTTP CLIENTS
+# =========================================================
+httpx==0.27.0
+requests==2.32.3
+python-multipart==0.0.7
+
+
+# =========================================================
+# LLM PROVIDERS (OPTIONAL BUT SUPPORTED)
+# =========================================================
+openai==1.35.7
+google-generativeai==0.8.6
+google-ai-generativelanguage==0.6.15
+# tiktoken is optional and requires a Rust toolchain on some systems.
+# Remove or install separately if needed.
+# tiktoken==0.7.0
+
+
+# =========================================================
+# DATA PROCESSING / UTILITIES
+# =========================================================
+# numpy==1.26.4  # Removed due to compilation issues on Windows without C compiler
+# regex is currently excluded to avoid local Windows compile requirements.
+
+
+# =========================================================
+# LOGGING / STRUCTURED OUTPUT
+# =========================================================
+loguru==0.7.2
+
+
+# =========================================================
+# GITHUB / PARSING SUPPORT
+# =========================================================
+beautifulsoup4==4.12.3
+markdown==3.6
+
+
+# =========================================================
+# TESTING
+# =========================================================
+pytest==8.2.2
+pytest-asyncio==0.23.7
+
+
+# =========================================================
+# OPTIONAL (FUTURE EXTENSIONS)
+# =========================================================
+# Uncomment when needed:
+
+# redis==5.0.4
+# faiss-cpu==1.8.0
+# sentence-transformers==3.0.1
+# whisper==1.1.10
+# torch>=2.2.0
